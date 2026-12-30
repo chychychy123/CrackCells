@@ -1,0 +1,42 @@
+{
+  "datasets": [
+    "CrackTree260",
+    "CrackForest",
+    "DeepCrack"
+  ],
+  "variants": {
+    "U": [
+      0,
+      0
+    ],
+    "Aux": [
+      0,
+      2
+    ],
+    "Local": [
+      0,
+      5
+    ],
+    "In": [
+      0,
+      4
+    ],
+    "S": [
+      0,
+      1
+    ]
+  },
+  "seeds": [
+    1237,
+    1238,
+    1239
+  ],
+  "width": 64,
+  "steps": 720,
+  "val_every": 30,
+  "batch": 16,
+  "lr": 0.001,
+  "lr_min": 1e-05,
+  "wd": 0.0001,
+  "seconds_per_process": 3600
+}
