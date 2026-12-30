@@ -1,0 +1,4 @@
+# Install PyTorch for your hardware first. See README.md.
+torch>=2.5.1
+numpy>=1.26
+Pillow>=10.0
